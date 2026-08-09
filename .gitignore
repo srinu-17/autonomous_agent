@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local database (SQLite, WAL sidecars)
+data/
+
+# Secrets — never commit real keys. .env.example is committed as a template.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Freebuff internal workspace files (app database, preview logs, run doc)
+.freebuff/
+desktop-v2.db
+desktop-v2.db-shm
+desktop-v2.db-wal
+
+# OS / editor
+.DS_Store
